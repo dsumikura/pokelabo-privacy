@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 2026-04-14
+Last updated: 2026-09-24
 
 This Privacy Policy describes how the "PokeLabo" mobile application (the "App") handles information.
 
@@ -16,24 +16,26 @@ This Privacy Policy describes how the "PokeLabo" mobile application (the "App") 
 
 ### 2-1. Information you enter
 
-The App stores the following information **locally on your device** (UserDefaults) for damage calculation and party management:
+The App stores the following information **locally on your device** for damage calculation and party management:
 
 - Attacker / defender Pokémon settings (species, nature, EVs, ranks, ability, item, moves, etc.)
 - Party composition
 - App preferences (display preset selection, etc.)
 
-This data **is not transmitted to the developer or any third party server**.
+This data **is not transmitted to the developer or any third party server**. Only when you export a backup from the Settings screen is it written to a file at the destination you choose.
 
 ### 2-2. Advertising information
 
 The App displays banner ads via Google AdMob. AdMob may collect:
 
-- Identifier for Advertisers (IDFA)
+- Advertising identifier (IDFA on iOS, Advertising ID on Android)
 - Device information (OS version, device model, etc.)
 - Coarse location information
 - Ad impressions and clicks
 
 On iOS 14.5 and later, IDFA usage requires user consent under App Tracking Transparency (ATT). You may decline; the App remains fully functional, but ads may be less relevant.
+
+Users in the European Economic Area (EEA) and the United Kingdom are shown a consent form provided by Google's User Messaging Platform (UMP). You can change your choices at any time from "Change ad privacy settings" in the App's Settings screen.
 
 For details, see [Google Privacy Policy](https://policies.google.com/privacy).
 
@@ -59,7 +61,7 @@ The developer does not sell or rent your personal information to any third party
 ## 5. Your Rights
 
 - All information stored locally on your device is removed when you uninstall the App.
-- Ad personalization preferences can be changed at any time from iOS Settings → Privacy & Security → Tracking.
+- Ad personalization preferences can be changed at any time from iOS Settings → Privacy & Security → Tracking, or on Android from Settings → Google → Ads. EEA / UK users can also use "Change ad privacy settings" in the App's Settings screen.
 
 ## 6. Children's Use
 
