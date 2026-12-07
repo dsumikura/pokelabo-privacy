@@ -1,6 +1,6 @@
 # プライバシーポリシー
 
-最終更新日: 2026-09-24
+最終更新日: 2026-12-07
 
 「PokeLabo」（以下「本アプリ」といいます）は、利用者のプライバシーを尊重し、本アプリで取り扱う情報について以下のとおり方針を定めます。
 
@@ -43,7 +43,6 @@ iOS 14.5 以降では、App Tracking Transparency（ATT）に基づき、IDFA �
 
 本アプリはポケモン・技などの最新データを下記から取得します。これらの通信ではアプリ識別情報以外の個人情報を送信しません。
 
-- GitHub Pages: <https://dsumikura.github.io/pokelabo-data/>
 - GitHub Raw: <https://raw.githubusercontent.com/dsumikura/pokelabo-data/>
 
 ## 3. 利用する第三者サービス
@@ -52,7 +51,7 @@ iOS 14.5 以降では、App Tracking Transparency（ATT）に基づき、IDFA �
 |---|---|---|---|
 | Google AdMob | Google LLC | 広告配信 | <https://policies.google.com/privacy> |
 | PokeAPI | PokeAPI 運営チーム | ポケモン画像（スプライト）取得 | <https://pokeapi.co/about> |
-| GitHub Pages / Raw | GitHub, Inc. | アプリデータ配信 | <https://docs.github.com/site-policy/privacy-policies/github-privacy-statement> |
+| GitHub Raw | GitHub, Inc. | アプリデータ配信 | <https://docs.github.com/site-policy/privacy-policies/github-privacy-statement> |
 
 ## 4. 第三者への提供
 

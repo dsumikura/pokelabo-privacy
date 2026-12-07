@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 2026-09-24
+Last updated: 2026-12-07
 
 This Privacy Policy describes how the "PokeLabo" mobile application (the "App") handles information.
 
@@ -43,7 +43,6 @@ For details, see [Google Privacy Policy](https://policies.google.com/privacy).
 
 The App fetches up-to-date Pokémon and move data from the following endpoints. No personal information beyond standard request metadata is transmitted.
 
-- GitHub Pages: <https://dsumikura.github.io/pokelabo-data/>
 - GitHub Raw: <https://raw.githubusercontent.com/dsumikura/pokelabo-data/>
 
 ## 3. Third-Party Services
@@ -52,7 +51,7 @@ The App fetches up-to-date Pokémon and move data from the following endpoints. 
 |---|---|---|---|
 | Google AdMob | Google LLC | Ad serving | <https://policies.google.com/privacy> |
 | PokeAPI | PokeAPI maintainers | Pokémon sprite images | <https://pokeapi.co/about> |
-| GitHub Pages / Raw | GitHub, Inc. | App data delivery | <https://docs.github.com/site-policy/privacy-policies/github-privacy-statement> |
+| GitHub Raw | GitHub, Inc. | App data delivery | <https://docs.github.com/site-policy/privacy-policies/github-privacy-statement> |
 
 ## 4. Sharing With Third Parties
 
